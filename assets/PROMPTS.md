@@ -2,17 +2,35 @@
 
 ## `assets/icon.png`
 
-- README update and image prompt author: Claude Sonnet 5.5
-- Image generation: OpenClaw `image_generate` with `openai/gpt-image-2`
-- Generated: 2026-11-29
+- Icon brief author: Claude Opus 5.6
+- Image generation: Codex CLI 0.179.0, built-in image generation; model id: not exposed
+- Generated: 2026-12-28
+- Generated file: `$CODEX_HOME/generated_images/01a2bf22-3710-7f50-ab1d-851d9270019f/exec-4a08ad79-4dc6-4e95-9ad1-c57ba2f7fa71.png`
 - Source images: none
 - Seed: not supported
-- Post-processing: GitHub Showcase 1.0.0. SHA-256 `88db5c8516065c5f7f15b68e40900a837a1d8f4ec19f07027370bc0734e76ab4`.
+- Post-processing: GitHub Showcase 1.0.0 (`content icon normalize`). SHA-256 `81c71d5a6ed3c489b500be8197d9623f806bc2952cea7f2f24519f642944e233`.
 
 ```text
-Create one simple square icon (1:1) in a bold, flat vector style with crisp solid shapes. The background is one flat solid pale color, #F8FAFC, filling the entire canvas edge to edge, with no gradients in the background, no vignette, no texture, no border, no frame, and no badge or tile behind the motif. The motif is an archive box with a forked branch rising out of it, centered and symmetrical. At the bottom, draw a wide, squat archive box: a solid dark teal (#115E59) rectangle with softly rounded corners, a slightly wider thick dark teal lid band across its top, and one small pale rounded-slot handle cutout in the middle of the front face. From the center of the lid a thick dark teal stem rises straight up and then splits into two thick diagonal prongs that form a wide letter Y, each prong ending in a solid dark teal circle. The golden focal accent is one solid brass-gold (#B8860B) circle, larger than the two end circles, placed exactly where the stem splits at the visual center of the icon and outlined by a thick dark teal ring. Color rule: dark teal (#115E59) must make up at least three quarters of all colored, non-background pixels, and the brighter brass-gold (#B8860B) is used only for small details, here just that one focal circle. All forms must be thick, bold, and high-contrast against the pale background, and must sit entirely inside the central 68% of the image, leaving an empty flat margin of at least 16% on every side. Keep the design original and generic. Hex codes are color specifications only and must not be drawn. No text, no lettering, no numbers, no logos, no people, no third-party content, no shadows, no glow.
+NEON NIGHT REPO ICON · romgenie-forks/.github
+
+Create one square 1024 × 1024 px image of a single repository glyph.
+Use a simple geometric silhouette with a luminous outline and one accent spark.
+Fill the entire background with one perfectly flat #F1F5F9 colour: no vignette, texture, gradient, shadow or glow in the background. Keep the glyph inside the central 688 × 688 px square.
+Size class SQUARE: a squarish glyph about 600 to 660 px on each side.
+
+GLYPH: Archive box with a forked branch. A plain square storage box seen from the front with a Y-shaped forked line rising out of its open top; each of the two prongs ends in a small open circle.
+SPARK PLACEMENT: A single small filled dot at the point where the line forks.
+PALETTE: outline #475569, glow #64748B; one spark in #0F172A.
+The spark is the only filled shape and the only element in #0F172A; keep the
+glyph outline in #475569 so the spark remains distinct at small sizes.
+
+No text, letters, numbers, words, logos, brand marks, human figures or third-party IP.
+
+Produce one image.
+The lock pass renders assets/icon.png as a flat glyph in the family's light-surface
+inks, without a tile or glow. Do not render the repository name in the image.
 ```
 
-## `assets/intro.svg`
+## `docs/images/banner.png`
 
-GitHub Showcase 1.0.0 composed the finished image with local profile or repository typography. SHA-256 `65f715959f5c3ce3094cef96f5dfc9397caff65648f825df0cef5b92b1c140a6`.
+GitHub Showcase 1.0.0 composed the banner from the icon and typeset text. SHA-256 `19c2c6ca4db533fedd444c3e8af497400ac199137d3b1ce043e79273c37127e4`.
