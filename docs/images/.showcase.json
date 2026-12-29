@@ -1,0 +1,68 @@
+{
+ "config_sha256": "49c38d02734507c6293afc1c3f4fec704969d03c9bd1df4b1661dd924e1b857a",
+ "fingerprint": "002af1fb7567d2b178a3d0cc201193e491f8453a9812b43b751a8c7bb6c6a00d",
+ "inputs": {
+  "description": "Organization profile for romgenie-forks, an archive of followed and forked AI-agent projects.",
+  "icon_sha256": "81c71d5a6ed3c489b500be8197d9623f806bc2952cea7f2f24519f642944e233",
+  "language": null,
+  "license": null,
+  "override_sha256": "4fe8f76060d4e04a3a0b949cb8ceed3128d7dcfec9e2654624a83aa665624514",
+  "owner": "romgenie-forks",
+  "repo": ".github",
+  "topics": [
+   "archive",
+   "archived-projects",
+   "completetech",
+   "github-profile",
+   "organization-profile"
+  ],
+  "type": "github-profile",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 93540,
+   "chips": [
+    {
+     "box": [
+      520,
+      241.6,
+      252.7,
+      38
+     ],
+     "kind": "key",
+     "source": "override",
+     "text": "Upstream work credited"
+    },
+    {
+     "box": [
+      784.7,
+      241.6,
+      128.2,
+      38
+     ],
+     "kind": "attr",
+     "source": "override",
+     "text": "Org profile"
+    }
+   ],
+   "fingerprint": "002af1fb7567d2b178a3d0cc201193e491f8453a9812b43b751a8c7bb6c6a00d",
+   "icon_source": "repo",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1407794218,
+   "scale": 2,
+   "sha256": "19c2c6ca4db533fedd444c3e8af497400ac199137d3b1ce043e79273c37127e4"
+  },
+  "card.svg": {
+   "exempt": "exempt:no-card",
+   "fingerprint": "002af1fb7567d2b178a3d0cc201193e491f8453a9812b43b751a8c7bb6c6a00d",
+   "repository_id": 1407794218
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
